@@ -4,7 +4,8 @@ title: Research Project
 ---  
 
 # My Final Research Project
-
+<p><a href="/Digital-Portfolio/DIG3171 Research Project.html" target="_blank" rel="noopener noreferrer">CLICK HERE TO OPEN MY GAME</a>.
+</p>
 # Abstract: How Context Shapes Young People's Emotional and Social Well-Being in Video Games
 
 My final research project used Twine to explore how ludic and extra-ludic experiences shape the social and emotional well-being of young people. My research project goes one step further from the general oversimplified idea of gaming being harmful or a means of escapism; instead, it focuses on how screen time changes its effect on development depending on human environments, relationships, and motivations to play. Because digital screens now function less as passive entertainment for adolescents and more as a hybrid reality connecting online spaces directly to offline life (Granic et al.), if this point is taken into consideration every time an interaction with a digital platform is taken, it is obvious how subtle shifts outside the screen can change a game's psychological impact. 
